@@ -1,0 +1,15 @@
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\bin\Debug\net9.0\SingleResponsibility.exe
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\bin\Debug\net9.0\SingleResponsibility.deps.json
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\bin\Debug\net9.0\SingleResponsibility.runtimeconfig.json
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\bin\Debug\net9.0\SingleResponsibility.dll
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\bin\Debug\net9.0\SingleResponsibility.pdb
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.AssemblyInfoInputs.cache
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.AssemblyInfo.cs
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.csproj.CoreCompileInputs.cache
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.sourcelink.json
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.dll
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\refint\SingleResponsibility.dll
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.pdb
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\SingleResponsibility.genruntimeconfig.cache
+C:\Users\44438098807\Desktop\SOLID\SingleResponsibility\obj\Debug\net9.0\ref\SingleResponsibility.dll

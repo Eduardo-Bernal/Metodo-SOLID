@@ -1,0 +1,15 @@
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.AssemblyInfoInputs.cache
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.AssemblyInfo.cs
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.csproj.CoreCompileInputs.cache
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.sourcelink.json
+C:\Users\44438098807\Desktop\SOLID\Liskov\bin\Debug\net9.0\Liskov.exe
+C:\Users\44438098807\Desktop\SOLID\Liskov\bin\Debug\net9.0\Liskov.deps.json
+C:\Users\44438098807\Desktop\SOLID\Liskov\bin\Debug\net9.0\Liskov.runtimeconfig.json
+C:\Users\44438098807\Desktop\SOLID\Liskov\bin\Debug\net9.0\Liskov.dll
+C:\Users\44438098807\Desktop\SOLID\Liskov\bin\Debug\net9.0\Liskov.pdb
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.dll
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\refint\Liskov.dll
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.pdb
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\Liskov.genruntimeconfig.cache
+C:\Users\44438098807\Desktop\SOLID\Liskov\obj\Debug\net9.0\ref\Liskov.dll
