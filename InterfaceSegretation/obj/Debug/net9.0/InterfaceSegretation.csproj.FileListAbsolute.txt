@@ -1,0 +1,14 @@
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.AssemblyInfoInputs.cache
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.AssemblyInfo.cs
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.csproj.CoreCompileInputs.cache
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\bin\Debug\net9.0\InterfaceSegretation.exe
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\bin\Debug\net9.0\InterfaceSegretation.deps.json
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\bin\Debug\net9.0\InterfaceSegretation.runtimeconfig.json
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\bin\Debug\net9.0\InterfaceSegretation.dll
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\bin\Debug\net9.0\InterfaceSegretation.pdb
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.dll
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\refint\InterfaceSegretation.dll
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.pdb
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\InterfaceSegretation.genruntimeconfig.cache
+C:\Users\44438098807\Desktop\SOLID\InterfaceSegretation\obj\Debug\net9.0\ref\InterfaceSegretation.dll
